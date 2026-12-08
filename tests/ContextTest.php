@@ -233,7 +233,7 @@ final class ContextTest extends TestCase
         $context = new Context;
         $context->add($value);
 
-        $this->assertNotSame($original, $value);
+        $this->assertCount(count($original) + 1, $value);
 
         unset($context);
 
