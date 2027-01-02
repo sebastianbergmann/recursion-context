@@ -2,6 +2,12 @@
 
 All notable changes are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## [9.0.0] - 2027-02-05
+
+### Removed
+
+* This component is no longer supported on PHP 8.4
+
 ## [8.0.1] - 2026-08-03
 
 ### Changed
@@ -97,6 +103,7 @@ All notable changes are documented in this file using the [Keep a CHANGELOG](htt
 
 * Tests etc. are now ignored for archive exports
 
+[9.0.0]: https://github.com/sebastianbergmann/recursion-context/compare/8.0...main
 [8.0.1]: https://github.com/sebastianbergmann/recursion-context/compare/8.0.0...8.0.1
 [8.0.0]: https://github.com/sebastianbergmann/recursion-context/compare/7.0...8.0.0
 [7.0.1]: https://github.com/sebastianbergmann/recursion-context/compare/7.0.0...7.0.1
